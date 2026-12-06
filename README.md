@@ -47,12 +47,12 @@ Total: **75,361** lines of code across **198** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 3 | 5 | 0 | 0 | 1 | 7 |
-| last60d | 2026-10-06 | 5 | 23 | 1 | 2 | 1 | 25 |
-| 90d | 2026-09-06 | 8 | 40 | 1 | 5 | 3 | 40 |
-| last180d | 2026-06-08 | 18 | 97 | 2 | 10 | 4 | 97 |
-| 360d | 2025-12-10 | 21 | 145 | 3 | 54 | 6 | 145 |
-| last720d | 2024-12-15 | 33 | 222 | 3 | 114 | 9 | 223 |
+| 30d | 2026-11-06 | 3 | 5 | 0 | 0 | 1 | 3 |
+| last60d | 2026-10-07 | 5 | 22 | 1 | 2 | 1 | 19 |
+| 90d | 2026-09-07 | 8 | 40 | 1 | 5 | 3 | 35 |
+| last180d | 2026-06-09 | 18 | 97 | 2 | 10 | 4 | 95 |
+| 360d | 2025-12-11 | 21 | 145 | 3 | 54 | 6 | 145 |
+| last720d | 2024-12-16 | 33 | 222 | 3 | 114 | 9 | 223 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for jiratui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:46:45Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:13:53Z._

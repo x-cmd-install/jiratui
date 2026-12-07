@@ -41,18 +41,18 @@ Total: **75,361** lines of code across **198** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 222 · **Open PRs**: 3 · **Closed issues**: 114 · **Open issues**: 9 · **Commits**: 223
+- **Releases**: 33 · **Merged PRs**: 222 · **Open PRs**: 4 · **Closed issues**: 114 · **Open issues**: 9 · **Commits**: 223
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 3 | 5 | 0 | 0 | 1 | 3 |
-| last60d | 2026-10-07 | 5 | 22 | 1 | 2 | 1 | 19 |
-| 90d | 2026-09-07 | 8 | 40 | 1 | 5 | 3 | 35 |
-| last180d | 2026-06-09 | 18 | 97 | 2 | 10 | 4 | 95 |
-| 360d | 2025-12-11 | 21 | 145 | 3 | 54 | 6 | 145 |
-| last720d | 2024-12-16 | 33 | 222 | 3 | 114 | 9 | 223 |
+| 30d | 2026-11-07 | 3 | 4 | 1 | 0 | 1 | 3 |
+| last60d | 2026-10-08 | 5 | 22 | 2 | 2 | 1 | 19 |
+| 90d | 2026-09-08 | 8 | 39 | 2 | 5 | 3 | 35 |
+| last180d | 2026-06-10 | 18 | 96 | 3 | 10 | 4 | 95 |
+| 360d | 2025-12-12 | 21 | 145 | 4 | 54 | 6 | 145 |
+| last720d | 2024-12-17 | 33 | 222 | 4 | 114 | 9 | 223 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for jiratui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:13:53Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:27:00Z._

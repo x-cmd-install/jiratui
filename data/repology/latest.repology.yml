@@ -58,6 +58,17 @@
     - pol.dellaiera@protonmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: jiratui
+  visiblename: jiratui
+  version: 1.19.0
+  origversion: null
+  status: outdated
+  summary: A Textual User Interface for interacting with Atlassian Jira from your shell
+  maintainers:
+    - pol.dellaiera@protonmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: jiratui
   visiblename: jiratui

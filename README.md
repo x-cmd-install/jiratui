@@ -47,12 +47,21 @@ Total: **75,361** lines of code across **198** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-23 | 3 | 12 | 2 | 2 | 1 | 16 |
-| 90d | 2026-09-23 | 6 | 30 | 3 | 3 | 1 | 28 |
-| last180d | 2026-06-25 | 16 | 86 | 4 | 9 | 4 | 85 |
-| 360d | 2025-12-27 | 21 | 145 | 5 | 52 | 6 | 145 |
-| last720d | 2025-01-01 | 33 | 222 | 5 | 114 | 9 | 223 |
+| 30d | 2026-11-23 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-24 | 3 | 11 | 2 | 2 | 1 | 16 |
+| 90d | 2026-09-24 | 6 | 29 | 3 | 3 | 1 | 28 |
+| last180d | 2026-06-26 | 16 | 84 | 4 | 9 | 4 | 85 |
+| 360d | 2025-12-28 | 21 | 145 | 5 | 52 | 6 | 145 |
+| last720d | 2025-01-02 | 33 | 222 | 5 | 114 | 9 | 223 |
+
+## Distribution status
+
+Reported by **8** distros on [repology.org](https://repology.org/project/jiratui). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.21.0` | ✅ latest |
+| Nix unstable | `1.19.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -63,4 +72,4 @@ Install metadata for jiratui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:26:46Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:06:06Z._

@@ -37,7 +37,7 @@ Total: **75,361** lines of code across **198** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,738 · **Forks**: 95 · **Open issues**: 123 · **Contributors**: 26
+- **Stars**: 1,738 · **Forks**: 94 · **Open issues**: 123 · **Contributors**: 26
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **75,361** lines of code across **198** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-26 | 3 | 11 | 3 | 2 | 1 | 16 |
-| 90d | 2026-09-26 | 6 | 28 | 4 | 3 | 1 | 28 |
-| last180d | 2026-06-28 | 16 | 83 | 5 | 9 | 4 | 85 |
-| 360d | 2025-12-30 | 21 | 145 | 6 | 52 | 6 | 145 |
-| last720d | 2025-01-04 | 33 | 222 | 6 | 114 | 9 | 223 |
+| 30d | 2026-11-26 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-27 | 3 | 11 | 3 | 2 | 1 | 16 |
+| 90d | 2026-09-27 | 6 | 28 | 4 | 3 | 1 | 28 |
+| last180d | 2026-06-29 | 16 | 83 | 5 | 9 | 4 | 85 |
+| 360d | 2025-12-31 | 21 | 145 | 6 | 52 | 6 | 145 |
+| last720d | 2025-01-05 | 33 | 222 | 6 | 114 | 9 | 223 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for jiratui lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:24:15Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T07:04:17Z._
